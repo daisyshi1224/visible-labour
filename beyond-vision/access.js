@@ -190,7 +190,7 @@ lbClose.addEventListener("click",restore);
 lb.addEventListener("click",e=>{if(e.target===lb)restore()});
 document.addEventListener("keydown",e=>{
  if(!isOpen())return;
- if(e.key==="Escape"){restore();return}
+ if(e.key==="Escape"){e.preventDefault();closeLightbox();restore();return}
  if(e.key==="Tab"){
  const candidates=[...lb.querySelectorAll('button:not([disabled]),a[href]')];
  if(!candidates.length)return;
@@ -198,5 +198,5 @@ document.addEventListener("keydown",e=>{
  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
  }
-});
+},true);
 })();
