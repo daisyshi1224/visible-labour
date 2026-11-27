@@ -1,0 +1,145 @@
+VISIBLE LABOUR, BEYOND VISION
+PLAIN-TEXT ACCESSIBLE TOUR AND USER JOURNEY
+Version: prototype / 27 November 2026
+
+A. VISITOR ORIENTATION
+A1. Website: https://daisyshi1224.github.io/visible-labour/beyond-vision/
+A2. The single shared exhibition contains 38 historic images in six original sections and three optional multi-sensory stations.
+A3. Choose the guided route, complete archive, or access protocol. A "Skip to multi-sensory exhibition" link is available to keyboard and screen reader users.
+A4. Display preferences: High contrast (on/off), Larger text (on/off), Text-first (on/off). Each control reports its pressed state.
+A5. No audio is automatic, no timers or flashing are intended. Audio and soundmarks are optional. The "Stop sound" button is always available in the toolbar.
+A6. Some historical workplace and excavation imagery may be uncomfortable. Visitor can leave or return at any time.
+A7. The historical images are drawn from Western Archives / Hines' Studio. New descriptions, narratives, soundmarks and diagrams are modern curatorial materials.
+
+B. MULTI-SENSORY STATION SELECTION
+B1. Select Work in Public, Women at Work, or Urban Infrastructure. Each has the same controls and page layout.
+B2. State change: selected station button receives aria-pressed=true; all others receive false. Focus moves to the selected station heading.
+B3. "Previous station" and "Next station" cycle through the same three stations.
+B4. Changing stations cancels any ongoing speech or sound.
+B5. Standard station order: source image and date / symbolic diagram and legend / spoken text transcript / description / interpretation / uncertainty / voluntary question.
+B6. The station can be understood without listening to any sound, and without accessing the image itself.
+
+STATION 01 — WORK IN PUBLIC
+Archival title: Shop interior
+Date: 1920
+Identifier: AFC341-S3-I12
+Source: Western Archives (Hines' Studio)
+
+Spoken tour, exactly as displayed on the website:
+Welcome to Work in Public. This photograph is catalogued as Shop interior, dating to 1920. It shows a retail workplace organised around counters, goods and display. Instead of imagining this as simply a place to shop, think about the activities organised by its furnishings. We can describe some objects, but a photograph cannot convey the voices or feelings of the people who worked here. You can pause, repeat, or move to any other station.
+
+Non-visual description:
+A historical black-and-white photograph catalogued as Shop interior. The supplied archival caption points to a retail environment shaped by counters, goods and display. The photograph represents a work environment as well as a place of exchange. The exact dimensions, individual identities and measured locations of objects are not established by the supplied caption; the symbolic diagram below does not claim to reproduce them.
+
+Curatorial interpretation:
+A counter is a social boundary as well as a physical feature. The room's arrangement makes some kinds of service labour visible while leaving the working conditions of those doing it uncertain.
+
+Unknown:
+The image does not give us recorded speech, ambient noise, pay rates or first-person accounts. Interpretations of workers' identities and feelings require additional evidence.
+
+Acoustic landmark:
+Two ascending sine tones at approximately 420Hz and 545Hz. Each is short and manually triggered; no historical sound is implied.
+Equivalent text: "Acoustic landmark: two ascending tones identify the commercial interior."
+
+Tactile concept:
+A large outer outline encloses two numbered rectangular work/display zones, plus a third point of activity. Legend: 1. Display and counter zone; 2. Another retail zone; 3. A symbolic point of human activity. Not a scaled reconstruction.
+This is downloadable SVG source only; physical fabrication has not occurred.
+
+Participatory question:
+What additional evidence might help us understand commercial labour?
+
+STATION 02 — WOMEN AT WORK
+Archival title: Hosiery mill sewing area
+Date: 1915
+Identifier: AFC341-S8-I11
+
+Spoken tour:
+This station is Women at Work. The 1915 archival record is titled Hosiery mill sewing area. Women work with sewing machinery inside a shared production setting. The photograph lets us examine the arrangement of people, equipment and repeated tasks. It cannot recover the sound of the machinery or tell us how the workers experienced time, fatigue and skill. What might a worker have added to this account?
+
+Non-visual description:
+A monochrome archival image titled Hosiery mill sewing area, dated 1915. The catalogue information describes women and machines in a sewing workplace. The arrangement suggests an organised production environment. Individual people's names, the precise machine types, distances and working conditions cannot be verified from the supplied caption alone.
+
+Curatorial interpretation:
+By linking workers to sewing equipment and shared work space, the photograph documents labour as a structured relation among bodies, tools and industrial organisation, rather than an isolated individual action.
+
+Unknown:
+No recorded sound, working schedule, wage information or first-person testimony has been established for this image in the exhibition's current source material.
+
+Acoustic landmark:
+Three even sine tones around 395Hz, manually triggered. A contemporary abstract mnemonic, not historic machine audio.
+Equivalent text: "Acoustic landmark: three even, short tones evoke repetition. This is not historical machine audio."
+
+Tactile concept:
+Numbered abstract zones for repeated work and a human point. Legend: 1. Conceptual sewing/work zone; 2. Another repeated-work zone; 3. Representative worker location. Arrangement is interpretive, not measured.
+
+Participatory question:
+Whose account would change how this image is interpreted?
+
+STATION 03 — URBAN INFRASTRUCTURE
+Archival title: Laying pipes in trench
+Date: 1916
+Identifier: AFC341-S4-SS1-I33
+
+Spoken tour:
+Welcome to Urban Infrastructure. This image, dated 1916, is catalogued as Laying pipes in trench. It records the labour of installing pipes in an excavated outdoor site. A finished street may hide the human work beneath it. Here the process is visible, but the photograph does not preserve the sound or bodily sensation of the work. Consider what an audio account from a worker might add to the archive.
+
+Non-visual description:
+The 1916 archival photograph is catalogued as Laying pipes in trench. The title and caption identify an excavation and pipe-installation setting, including workers and a trench. The exact depth, distances and layout of equipment have not been established from the catalogue data and should not be inferred from the diagram.
+
+Curatorial interpretation:
+Infrastructure is often experienced as an invisible service. This photograph draws attention to the labour that builds urban systems before they are covered over or normalised in everyday use.
+
+Unknown:
+Without additional records, we cannot know the workers' experiences, the physical conditions or the original sounds of the construction site.
+
+Acoustic landmark:
+One 240Hz sine tone followed by 445Hz and 525Hz, manually triggered and abstract.
+Equivalent text: "Acoustic landmark: one low tone followed by two higher tones marks the transition to an outdoor construction site."
+
+Tactile concept:
+1. Excavation and pipe zone; 2. Adjacent work area; 3. Conceptual position of human labour. Symbolic only.
+
+Participatory question:
+Which forms of labour remain invisible once infrastructure is complete?
+
+C. PARTICIPATORY QUESTION STATES (ALL STATIONS)
+Action: Select "Missing voices".
+Response: "The archive photograph rarely preserves workers' own testimony. Oral histories or records created by workers could change this interpretation."
+Action: Select "Spatial relationships".
+Response: "Spatial narration may be a way of exploring the photograph without seeing it. A tactile diagram would need historical checking and specialist review."
+Action: Select "Missing evidence".
+Response: "Titles and dates are archival metadata, while the soundmark, diagram and curatorial interpretation are contemporary creations. These forms of evidence should remain distinguishable."
+Each response updates one polite live region without changing the page. Response is not collected or transmitted.
+
+D. COMPLETE ARCHIVE
+Six original zones:
+1. Work in Public — Commercial interiors
+2. Collective Identity — Workers and group portraits
+3. Work with Machines — Factory production
+4. Work as Skill — Workshops and repair
+5. Women at Work — Gendered industrial labour
+6. Work in Urban Infrastructure — Streets, pipes and electrification
+The 38 image buttons open a dialog. Activate Close or Escape to dismiss; focus returns to the initiating object in the redesigned interaction.
+
+E. INSTITUTIONAL ACCESS GUIDE
+E1. Access is not a separate reduced edition.
+E2. Manual sound, complete spoken transcripts, text-first mode, high contrast and increased text are available in the same experience.
+E3. Visitors may pause, repeat or skip; no response or timing is compulsory.
+E4. Archive titles, interpretations and unresolved details are differentiated.
+E5. Physical tactile graphics have not yet been produced; SVG concepts are preproduction source only.
+E6. Completion claims require keyboard and screen-reader technical checks and feedback from users with access expertise.
+
+F. SOFTWARE INTERACTION STATE MAP
+Initial: Station 01 selected; aria-pressed true; no audio.
+Select another station: cancel audio; update all text, image, description, legend and cue; focus its heading.
+Listen to tour: browser-generated English speech from the displayed text; no sound if unsupported, transcript remains.
+Play soundmark: short oscillator tones on direct user request; visual text equivalent always present.
+Stop sound: speech canceled, scheduled sound stopped when possible.
+High contrast: toggle body class; button aria-pressed updates; current page position retained.
+Larger text: toggle font-size class; aria-pressed updates.
+Text-first: hide visual media and keep all narrative content; aria-pressed updates.
+Question choice: update live text and remain at the same station.
+Archive image activate: open dialog and move focus to close control; closing by button/Escape/backdrop restores initiating button focus.
+SVG download: download prototype vector image, no download analytics collected.
+
+End of companion text.
